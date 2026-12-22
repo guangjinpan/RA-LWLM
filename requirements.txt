@@ -1,0 +1,26 @@
+# RA-LWLM 依赖 / dependencies
+#   pip install -r requirements.txt
+#
+# torch 按自己的 CUDA 版本装（见 https://pytorch.org），例如 CUDA 12.4：
+# Install torch for your own CUDA version first, e.g. for CUDA 12.4:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+
+# 训练与评测 / training and evaluation
+torch>=2.1
+pytorch-lightning>=2.0
+numpy
+h5py
+scipy
+torchvision          # fm/model.py 里的一个组件用到 / used by one component in fm/model.py
+tensorboardX         # 训练曲线 / training curves
+
+# 数据集生成（只有第 1 步需要；已有数据集则不必安装）
+# Dataset generation (step 1 only; not needed if you already have the dataset)
+# sionna>=1.0        # 需要 GPU / requires a GPU
+# matplotlib         # 场景拓扑图 / scene topology plots
+# DeepMIMOv3         # 仅跨数据集验证 / only for the cross-dataset check
+
+# 在 HPC 集群上：先 module load + 激活现成的环境，缺什么再 pip install --no-deps <pkg>，
+# 不要整体 pip install（会拉一份几 GB 的 torch 覆盖 module 里的版本）。
+# On an HPC cluster: load the site modules/venv first and add only what is missing with
+# `pip install --no-deps <pkg>`; a plain bulk install pulls a multi-GB torch that shadows it.
