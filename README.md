@@ -90,3 +90,58 @@ python ra_lwlm/bench_complexity.py --ra_ckpt $CKPT      # optional: size and lat
 Results are written to `results/`: mean, median and 90th-percentile errors, plus CDF files. They are reported for training scenes (SS) and test scenes (US), each split into LOS and NLOS.
 
 For all options, run a script with `--help`.
+
+## Citation
+
+If you find this work helpful, please consider citing:
+
+```bibtex
+@article{Pan2026RALWLM,
+  author={Pan, Guangjin and Chen, Hui and Cheng, Hei Victor and Wymeersch, Henk},
+  journal={IEEE J. Sel. Topics Signal Process.},
+  title={RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models},
+  year={2026},
+  volume={},
+  number={},
+  pages={1-16},
+}
+
+@article{pan2025large,
+  title={Large Wireless Localization Model (LWLM): A Foundation Model for Positioning in 6G Networks},
+  author={Pan, Guangjin and Huang, Kaixuan and Chen, Hui and Zhang, Shunqing and H{\"a}ger, Christian and Wymeersch, Henk},
+  journal={IEEE Trans. Wireless Commun.},
+  year={2026},
+  volume={25},
+  number={},
+  pages={21449-21464},
+}
+```
+
+Some other papers:
+
+```bibtex
+@article{Ren2026GAPLWLM,
+  author={Ren, Zichen and Pan, Guangjin and Huang, Kaixuan and Chen, Xiaojing and Zhang, Shunqing and Xing, Zheng and Wymeersch, Henk},
+  journal={IEEE Wireless Commun. Lett.},
+  title={GAP-LWLM: Geometry-Aware Prompt Tuning for Cross-Scene Localization with a Wireless Foundation Model},
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+}
+
+@article{pan2025ai,
+  title={AI-driven wireless positioning: Fundamentals, standards, state-of-the-art, and challenges},
+  author={Pan, Guangjin and Gao, Yuan and Gao, Yilin and Yu, Wenjun and Zhong, Zhiyong and Yang, Xiaoyu and Guo, Xinyu and Xu, Shugong},
+  journal={IEEE Communications Surveys \& Tutorials},
+  year={2025},
+  publisher={IEEE}
+}
+
+@article{huang2026retrieval,
+  title={A Retrieval-Assisted Framework for Wireless Localization},
+  author={Huang, Haoyu and Pan, Guangjin and Huang, Kaixuan and Zhang, Shunqing and Zhang, Yuhao and Keskin, Musa Furkan and Xing, Zheng and Wymeersch, Henk},
+  journal={arXiv preprint arXiv:2603.06158},
+  year={2026}
+}
+```
